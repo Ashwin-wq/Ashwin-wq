@@ -93,7 +93,7 @@ Rajalakshmi Engineering College, Chennai
 
 - 💼 LinkedIn: www.linkedin.com/in/ashwin-c-b5592b331
 - 💻 GitHub: https://github.com/Ashwin-wq
-- 📧 Email: ashwin.c.2024.se@rajalakshmi.edu.in
+- 📧 Email: ashwin.c.2024.cse@rajalakshmi.edu.in
 
 ---
 
